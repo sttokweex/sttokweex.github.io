@@ -36,3 +36,9 @@
 .project-showcase .project-links{margin:12px 0 0;padding-top:11px;border-top:1px solid var(--line)}
 .project-showcase .project-links a{font-size:10px}
 @media(max-width:560px){.project-cover{aspect-ratio:1.5}.project-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.project-gallery img{height:150px}.project-gallery figure a{min-height:120px}.project-showcase .project-desc{min-height:0}}
+
+.project-detail-heading{font-size:11px;font-weight:650;margin:3px 0 11px}
+.project-feature-list{list-style:none;display:grid;gap:10px;margin:0 0 15px;padding:0}
+.project-feature-list li{display:grid;gap:3px;padding-left:12px;border-left:2px solid var(--accent-soft)}
+.project-feature-list b{font-size:11px;font-weight:650}
+.project-feature-list span{color:#666c67;font-size:10px;line-height:1.55}
