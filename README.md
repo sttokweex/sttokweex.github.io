@@ -1,18 +1,15 @@
-# Портфолио Кирилла Карикова
+# Кирилл Кариков — портфолио
 
-Статический сайт с двумя целевыми версиями: `/frontend.html` и `/fullstack.html`. Сторонний backend и сборка не нужны.
+Привет! Я Кирилл, frontend- и fullstack-разработчик. Здесь собрал проекты, над которыми работал, и то, что умею делать: от удобных интерфейсов до API и обработки данных.
 
-## Опубликованный сайт
+## Портфолио
 
-- Главная: <https://sttokweex.github.io/>
-- Frontend: <https://sttokweex.github.io/frontend.html>
-- Fullstack: <https://sttokweex.github.io/fullstack.html>
+- [Frontend](https://sttokweex.github.io/frontend.html) — React, TypeScript, интерфейсы и производительность.
+- [Fullstack](https://sttokweex.github.io/fullstack.html) — разработка продукта целиком: клиентская часть, сервер и данные.
 
-Скриншоты The Most и Jumpster хранятся в `images/`. Превью RoomStake, Yagoda и Questionnaire берутся из публичных скриншотов в README соответствующих GitHub-репозиториев и открываются в раскрывающихся карточках.
+В карточках проектов есть краткое описание, стек и ссылки на демо или исходный код, если они доступны.
 
-## Публикация через GitHub Pages
+## Связаться
 
-1. В репозитории `sttokweex/sttokweex.github.io` сайт публикуется из ветки `main`, папки `/ (root)`.
-2. При каждом push GitHub Pages автоматически собирает и обновляет сайт.
-
-Сайт использует Google Fonts с системными запасными шрифтами. Контактные ссылки ведут на почту, телефон и Telegram. Коммерческие проекты описаны без ссылок на приватные репозитории; Questionnaire оставлен как открытый код.
+- [Telegram](https://t.me/sttokweex)
+- [Электронная почта](mailto:karikovks@yandex.ru)
