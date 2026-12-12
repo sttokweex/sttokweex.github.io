@@ -8,7 +8,7 @@
 - Frontend: <https://sttokweex.github.io/frontend.html>
 - Fullstack: <https://sttokweex.github.io/fullstack.html>
 
-Скриншоты The Most и Jumpster хранятся в `images/`. У RoomStake и Yagoda сейчас указаны GitHub-ссылки; их скриншоты можно добавить позже, когда они появятся в README проектов.
+Скриншоты The Most и Jumpster хранятся в `images/`. Превью RoomStake, Yagoda и Questionnaire берутся из публичных скриншотов в README соответствующих GitHub-репозиториев и открываются в раскрывающихся карточках.
 
 ## Публикация через GitHub Pages
 
