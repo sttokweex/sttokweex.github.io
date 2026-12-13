@@ -14,7 +14,9 @@
     try { localStorage.setItem('portfolio-theme', theme); } catch {}
   });
   const dialog = document.querySelector('.lightbox');
-  document.querySelectorAll('.project img, .real-art img').forEach(img => {
+  let opener;
+  dialog?.addEventListener('close', () => opener?.focus());
+  document.querySelectorAll('.project img, .real-art img, .case-gallery img').forEach(img => {
     const parentLink = img.closest('a');
     const trigger = parentLink || img;
     if (!parentLink) { img.tabIndex = 0; img.setAttribute('role', 'button'); img.setAttribute('aria-label', 'Увеличить — ' + img.alt); }
@@ -23,6 +25,7 @@
       const large = dialog.querySelector('img');
       large.src = parentLink?.href || img.src;
       large.alt = img.alt;
+      opener = trigger;
       dialog.showModal();
     };
     trigger.addEventListener('click', show);
