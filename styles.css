@@ -79,3 +79,24 @@ html[data-theme=dark] .project-gallery figcaption{color:#bec9c0}
 .project-links a{transition:none}.role-switch a{transition:none}
 .real-art::before,.real-art::after{pointer-events:none}.real-art img{position:relative;z-index:1}.art-caption{z-index:2;pointer-events:none}
 .case-page .case-lead{font-size:clamp(22px,4vw,32px);line-height:1.4}.button{transition:transform .2s,box-shadow .2s}.arrow,.top-contact span,.text-link span{font-family:Arial,sans-serif}
+
+/* Home page */
+.landing-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding:64px 0 52px}
+.home .landing-intro h1{font-size:clamp(44px,5.1vw,72px);line-height:1.06;letter-spacing:-.06em;margin:20px 0 24px}
+.landing-lead{font-size:16px;line-height:1.8;max-width:510px;color:var(--muted)}
+.landing-actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin:28px 0 20px;font-size:14px}
+.landing-location{font-size:12px;color:var(--muted)}
+.landing-showcase{display:block;position:relative;overflow:hidden;padding:28px;background:#e6ece5;border:1px solid #d2dcd0;border-radius:16px;color:#202723}
+.showcase-caption{display:flex;flex-direction:column;gap:10px;font-size:12px}.showcase-caption>span:first-child{font:10px var(--mono);letter-spacing:.08em}.showcase-caption strong{font-size:30px;letter-spacing:-.04em}
+.showcase-phones{display:flex;align-items:center;justify-content:center;gap:18px;height:340px;padding:24px 0}
+.showcase-phones img{height:290px;width:auto;max-width:46%;object-fit:contain;filter:drop-shadow(0 10px 12px #20302322);border-radius:10px}.showcase-phones img+img{transform:translateY(16px)}
+.showcase-bottom{display:flex;align-items:center;gap:12px;border-top:1px solid #c9d4c6;padding-top:20px;font-size:11px}.showcase-bottom strong{font-size:30px;letter-spacing:-.05em}.showcase-bottom span:last-child{margin-left:auto}
+.landing-roles{display:grid;grid-template-columns:1fr 1fr;gap:20px}.landing-roles>a{padding:28px;border:1px solid var(--line);background:var(--white)}.landing-roles h2{font-size:25px;letter-spacing:-.04em;margin:18px 0 10px}.landing-roles p{color:var(--muted);font-size:13px}.landing-roles>a>span:last-child{display:block;font-size:14px;margin-top:24px;color:var(--accent)}
+.landing-projects{padding:80px 0}.landing-section-head{display:flex;justify-content:space-between;align-items:start;margin-bottom:32px}.landing-section-head h2{font-size:38px;letter-spacing:-.05em;line-height:1.15;margin:0}.landing-section-head em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
+.landing-case-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.landing-case-grid>a{display:flex;flex-direction:column;padding:32px;background:var(--white);border:1px solid var(--line)}.landing-case-grid strong{font-size:64px;letter-spacing:-.06em;margin:20px 0;color:var(--accent)}.landing-case-grid strong.technology-word{font-size:48px;line-height:1.5}.landing-case-grid h3{font-size:24px;line-height:1.35;letter-spacing:-.03em}.landing-case-grid p{font-size:15px;line-height:1.7;color:var(--muted)}.landing-case-grid>a>span:last-child{margin-top:auto;padding-top:20px;font-size:14px}
+.landing-contact{display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding:36px 0 48px}.landing-contact h2{font-size:32px;letter-spacing:-.04em;margin:0}
+html[data-theme=dark] .landing-showcase{background:#263b30;border-color:#43564a;color:#edf2ed}html[data-theme=dark] .showcase-bottom{border-color:#526456}
+@media(max-width:850px){.landing-intro{gap:30px}.showcase-phones{height:280px}.showcase-phones img{height:230px}.showcase-bottom{flex-wrap:wrap}.showcase-bottom span:last-child{margin-left:0}}
+@media(max-width:650px){.landing-intro{grid-template-columns:1fr;gap:28px;padding:36px 0}.home .landing-intro h1{font-size:clamp(40px,10.5vw,62px)}.landing-roles,.landing-case-grid{grid-template-columns:1fr}.landing-section-head,.landing-contact{display:block}.landing-section-head h2{font-size:32px}.landing-projects{padding:48px 0}.landing-contact .button{margin-top:24px;display:inline-block}.landing-case-grid>a,.landing-roles>a{padding:24px}.showcase-phones{height:310px}.showcase-phones img{height:270px}.home .availability{display:none}}
+
+.top-contact span{color:inherit}
