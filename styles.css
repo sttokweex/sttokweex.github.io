@@ -120,3 +120,22 @@ html[data-theme=dark] .landing-showcase{background:#263b30;border-color:#43564a;
 @media(max-width:560px){.project-feature-list{grid-template-columns:1fr}.metric-row{grid-template-columns:1fr 1fr}.metric-item{padding:10px}.project-flow li{flex-basis:108px}}
 @media(prefers-reduced-motion:reduce){.project-flow{scroll-behavior:auto}}
 .showcase-bottom small{max-width:19ch;color:var(--muted);font-size:9px;line-height:1.35}
+
+/* Compact case pages: align each engineering decision in a readable row. */
+.case-page{margin:54px auto}
+.case-page section{margin:36px 0}
+.case-page section>h2{margin:0 0 16px;font-size:clamp(24px,3vw,30px);line-height:1.2}
+.case-page section>p{margin:0;line-height:1.65}
+.case-page section>article{display:grid;grid-template-columns:minmax(190px,.38fr) minmax(0,1fr);gap:28px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}
+.case-page section>article:first-of-type{padding-top:0;border-top:0}
+.case-page section>article h3{margin:0;font-size:17px;line-height:1.4}
+.case-page section>article p{margin:0;font-size:15px;line-height:1.65}
+@media(max-width:700px){
+ .case-page{margin:34px auto}
+ .case-page section{margin:28px 0}
+ .case-page section>h2{margin-bottom:12px}
+ .case-page section>article{grid-template-columns:minmax(0,1fr);gap:5px;padding:13px 0}
+ .case-page section>article:first-of-type{padding-top:0}
+ .case-page section>article h3{font-size:16px}
+ .case-page section>article p{font-size:14px;line-height:1.6}
+}
