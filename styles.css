@@ -100,3 +100,23 @@ html[data-theme=dark] .landing-showcase{background:#263b30;border-color:#43564a;
 @media(max-width:650px){.landing-intro{grid-template-columns:1fr;gap:28px;padding:36px 0}.home .landing-intro h1{font-size:clamp(40px,10.5vw,62px)}.landing-roles,.landing-case-grid{grid-template-columns:1fr}.landing-section-head,.landing-contact{display:block}.landing-section-head h2{font-size:32px}.landing-projects{padding:48px 0}.landing-contact .button{margin-top:24px;display:inline-block}.landing-case-grid>a,.landing-roles>a{padding:24px}.showcase-phones{height:310px}.showcase-phones img{height:270px}.home .availability{display:none}}
 
 .top-contact span{color:inherit}
+
+/* Project cards: easier scanning, clearer outcomes, and compact process diagrams. */
+.project-context{display:inline-flex;max-width:100%;margin:2px 0 12px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--accent-soft);color:var(--accent);font:10px/1.35 var(--mono)}
+.project-desc{line-height:1.65}
+.project-flow{display:flex;align-items:stretch;gap:14px;overflow-x:auto;list-style:none;margin:14px 0 18px;padding:0 0 4px;scrollbar-width:thin;scroll-snap-type:x proximity}
+.project-flow li{position:relative;display:flex;flex:1 0 105px;align-items:center;justify-content:center;min-height:44px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--white);font-size:10px;line-height:1.4;text-align:center;scroll-snap-align:start}
+.project-flow li+li:before{content:"→";position:absolute;left:-13px;top:50%;transform:translate(-50%,-50%);color:var(--accent);font:14px var(--mono)}
+.project-feature-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important;margin:0 0 15px!important}
+.project-feature-list li{gap:6px!important;padding:12px!important;border:1px solid var(--line)!important;border-left:3px solid var(--accent-soft)!important;border-radius:8px;background:var(--white)}
+.project-feature-list b{font-size:12px!important;line-height:1.4}
+.project-feature-list span{font-size:11px!important;line-height:1.55!important}
+.metric-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0!important}
+.metric-item{display:flex;flex-direction:column;gap:5px;min-width:0;padding:13px;border:1px solid var(--line);border-radius:9px;background:var(--accent-soft)}
+.metric-item b{font-size:24px!important;line-height:1;color:var(--accent)}
+.metric-item span{margin:0!important;font-size:10px!important;line-height:1.45;color:var(--muted)}
+.project-result small{max-width:16ch;margin-top:3px;color:var(--muted);font-size:9px;line-height:1.4}
+.architecture-line span{flex:1;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--accent-soft);text-align:center;line-height:1.4}
+@media(max-width:560px){.project-feature-list{grid-template-columns:1fr}.metric-row{grid-template-columns:1fr 1fr}.metric-item{padding:10px}.project-flow li{flex-basis:108px}}
+@media(prefers-reduced-motion:reduce){.project-flow{scroll-behavior:auto}}
+.showcase-bottom small{max-width:19ch;color:var(--muted);font-size:9px;line-height:1.35}
