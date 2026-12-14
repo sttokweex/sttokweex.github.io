@@ -5,7 +5,7 @@
   <meta name="description" content="Task Tracker — кейс Кирилла Карикова: RBAC, диаграмма Ганта, оптимизация загрузки страниц и результаты работы над пользовательскими сценариями.">
   <title>Task Tracker — кейс Кирилла Карикова</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/styles.6b4e5e6c1c4a.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/styles.1320f7efbef8.css">
   <meta property="og:type" content="website"><meta property="og:title" content="Task Tracker — кейс Кирилла Карикова"><meta property="og:description" content="Ускорение ключевых страниц более чем в три раза, RBAC и диаграмма Ганта."><meta property="og:image" content="https://sttokweex.github.io/images/social.png"><meta name="twitter:card" content="summary_large_image"><script src="assets/portfolio.d4112b094d32.js" defer></script><link rel="canonical" href="https://sttokweex.github.io/case-task-tracker.html"><meta property="og:url" content="https://sttokweex.github.io/case-task-tracker.html"><link rel="icon" href="favicon.svg" type="image/svg+xml"><script src="assets/theme.6cad8e4aaf2a.js"></script>
 </head>
 <body id="top" class="portfolio">
@@ -24,14 +24,14 @@
       </section>
       <section id="contribution">
         <h2>Мой вклад</h2>
-        <p>Разрабатывал клиентскую часть на React и TypeScript. Реализовал роли и права доступа, добавил визуализацию прогресса и диаграмму Ганта, интегрировал интерфейс с API. Перерабатывал пользовательские сценарии и оптимизировал загрузку страниц.</p>
+        <p>Разрабатывал клиентскую часть на React и TypeScript: от интеграции с API до интерфейсов задач, ролей и планирования. Отвечал за оптимизацию загрузки ключевых страниц и улучшение пользовательских сценариев.</p>
       </section>
       <section id="decisions">
         <h2>Инженерные решения</h2>
-        <article><h3>Загрузка ключевых страниц</h3><p>Сочетал кеширование, разделение кода (code splitting) и отложенную загрузку (lazy loading). Это сократило время загрузки ключевых страниц более чем в три раза.</p></article>
-        <article><h3>Доступ по ролям</h3><p>Реализовал RBAC — ролевую модель, которая ограничивает действия в интерфейсе в зависимости от прав пользователя.</p></article>
-        <article><h3>Планирование и прогресс</h3><p>Добавил графики прогресса и диаграмму Ганта, чтобы показывать ход задач и сроки в рабочем интерфейсе.</p></article>
-        <article><h3>Состояние и проверки</h3><p>Использовал MobX для управления состоянием, Axios для работы с API и Jest для тестирования изменений.</p></article>
+        <article><h3>Загрузка ключевых страниц</h3><p>Совместил кеширование данных, разделение кода и отложенную загрузку модулей. Так браузер загружал необходимую для текущего экрана часть приложения, а повторные переходы могли использовать кеш. По результатам проекта ключевые страницы стали загружаться более чем втрое быстрее.</p></article>
+        <article><h3>Доступ по ролям</h3><p>Реализовал RBAC: набор доступных действий в интерфейсе зависит от роли пользователя. Это помогает показывать команде рабочие инструменты согласно её правам.</p></article>
+        <article><h3>Планирование и прогресс</h3><p>Добавил графики прогресса и диаграмму Ганта, чтобы рядом с задачами видеть ход работы и сроки. Диаграмма связывает список задач с их положением во времени.</p></article>
+        <article><h3>Интеграция и регрессии</h3><p>Использовал MobX для клиентского состояния, Axios для запросов к API и Jest для проверок. Разделение этих частей упрощало сопровождение экранов задач и планирования.</p></article>
       </section>
       <div class="metric-row"><div class="metric-item"><b>×3</b><span>ускорение загрузки ключевых страниц</span></div><div class="metric-item"><b>−27%</b><span>показатель отказов после переработки сценариев</span></div></div>
       <section id="result">
