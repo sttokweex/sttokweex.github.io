@@ -18,7 +18,7 @@
 
 Статический сайт без сборки. Запуск из корня репозитория — `python -m http.server 3000`.
 
-Основные страницы — `frontend.html`, `fullstack.html`. Подробные кейсы находятся в `case-*.html`. PDF-резюме генерируются из соответствующих `resume-*.html` печатью Chromium в формате A4.
+Основные страницы — `index.html`, `frontend.html`, `fullstack.html`. Подробные кейсы находятся в `case-*.html`. Главная поддерживает `?role=frontend` и `?role=fullstack`; интерактив Themost использует только фиктивные данные и не обращается к API. `resume-frontend.pdf` и `resume-fullstack.pdf` — самостоятельные оригинальные PDF, полученные от владельца и не генерируемые из HTML. Проверено: оба документа по 4 страницы; Frontend SHA-256 `110bf3a566da7b6231a96020b19dbc7a101318d54ccc684a79517b4847fde069`, Fullstack SHA-256 `62c2d1bb32d80e5a5b1a714dc0a544a076d66e96b3684b8cd212e9ee212b7cf5`. `resume-frontend.html` и `resume-fullstack.html` остаются отдельными веб-версиями; печатью из них PDF-файлы не перезаписывать.
 
 Для повторения проверки установите Playwright и axe-core в окружении разработки. Команда `node scripts/audit.cjs` проверяет шесть страниц в двух темах по автоматизируемым правилам WCAG A/AA и отсутствие горизонтального переполнения на шести ширинах. Скрипту нужен Chromium в /usr/bin/chromium и сайт на localhost:3000.
 
